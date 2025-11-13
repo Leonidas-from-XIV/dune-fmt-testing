@@ -1,0 +1,12 @@
+(lang dune 3.21)
+
+;(repository
+;  (name upstream1)
+;  (source "git+https://github.com/ocaml/opam-repository.git#5d4264ba7c374fec017fae14707f1809bea0669a"))
+
+;(lock_dir
+;; (repositories upstream1 overlay)
+;  (depopts lwt)
+; )
+
+(pkg enabled)
