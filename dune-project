@@ -7,4 +7,4 @@
 
 (package
   (name dune-fmt-testing)
-  (depends ocaml fmt lwt))
+  (depends (ocaml (>= 4.14)) fmt yojson))
